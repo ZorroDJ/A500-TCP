@@ -2,7 +2,7 @@
 
 <center><img src="img/rev3.jpg"></center>
 
-This device started as a sort of "BBS with music" via proprietary protocol over TCP/IP (WiFi) using [IMP Software](http://aminet.net/package/mus/play/imp3), and no general-purpose TCP/IP network interface was ever released by original authors. In the original GitHub (and Aminet) a very outdated firmware & software versiona are include: here, a recent updated from live network can be found in Imp3/ directory(hunk Amiga executable).
+This device started as a sort of "BBS with music" via proprietary protocol over TCP/IP (WiFi) using [IMP Software](http://aminet.net/package/mus/play/imp3), and no general-purpose TCP/IP network interface was ever released by original authors. In the original GitHub (and Aminet) a very outdated firmware & software version are include: here, a recent updated from live network can be found in `Imp3` directory (hunk Amiga executable).
 
 ## Using the IMP firmware
 
@@ -20,7 +20,7 @@ esptool --chip esp32 --port /dev/ttyUSB0 --baud 921600 --before default_reset --
 ```
 
 The IMP firmware (like software) automatically updates itself via obfuscated proprietary protocol: no real authentication / crypto is used. Beware.
-fw_36.bin is the old, original firmware, and it's nearly a stub. On firmware_impbox/ directory you will also find all known firmwares distributed, up to the version 50.
+`fw_36.bin` is the old, original firmware, and it's nearly a stub. On `firmware_impbox` directory you will also find all known firmwares distributed, up to the version 50.
 
 ### Using with IMP3 with the original "BBS-like" firmware
 
