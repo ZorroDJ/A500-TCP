@@ -2,8 +2,7 @@
 
 <center><img src="img/rev3.jpg"></center>
 
-This device provides wireless connectivity to your Amiga.
-The primary purpose is for use with [IMP](http://aminet.net/package/mus/play/imp3), but with proper firmware it can act as general-purpose network interface.
+This device started as a sort of "BBS with music" via proprietary protocol over TCP/IP (WiFi) using [IMP Software](http://aminet.net/package/mus/play/imp3), and no general-purpose TCP/IP network interface was ever released by original authors.
 
 ## Using the IMP firmware
 
@@ -20,9 +19,9 @@ esptool --chip esp32 --port /dev/ttyUSB0 --baud 921600 --before default_reset --
 0x10000 fw_36.bin
 ```
 
-The IMP firmware automatically updates itself, so you need to flash it manually only once.
+The IMP firmware automatically updates itself via obfuscated protocol, and the old, original firmware contained here is just a stub.
 
-### Using with IMP3
+### Using with IMP3 with the original "BBS-like" firmware
 
 The firmware makes use of SD1306 or compatible OLED I2C display - be sure to connect one at least during registration and configuration phase.
 
@@ -46,13 +45,6 @@ Once configured, to launch IMP, type:
 imp3 ib
 ```
 
-## Differences between PCB revisions
-
-Be sure to use the latest PCB revision - old ones are buggy and not supported.
-
-The board currently recommended by IMP authors is rev3.
-There's also rev3s board with SD card slot which cauld be made to work with modified sdbox firmware, and will be eventually suported by the universal firmware.
-
 ## Using the universal firmware
 
-TBD - this firmware is currently not available.
+No "universale" TCP/IP firmware was ever released, and this unit is just like a futile device. As I don't want crap on my computer lab, I will create the firmware soon.
